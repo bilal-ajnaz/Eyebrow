@@ -42,7 +42,7 @@ export const features: Feature[] = [
     group: "System",
     icon: "battery",
     title: "Battery and power",
-    body: "Plug in and the notch drops into a battery card: the percentage, a level bar, the charger's wattage and the time to full. Prefer the slim one-line alert? Switch to Classic in Settings. The Batteries widget adds a ring for your Mac, keyboard, mouse and trackpad.",
+    body: "Plug in and the notch shows a slim one-line alert with the charge level. Click the battery in the open notch for its maximum capacity, power state and time to full. The Batteries widget adds a ring for your Mac, keyboard, mouse and trackpad.",
   },
   {
     group: "Widgets",
