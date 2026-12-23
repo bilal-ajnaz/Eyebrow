@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "What Eyebrow stores on your Mac, the optional features that contact a third party, and what we never collect. No account, no analytics, no ads.",
 };
 
-const EFFECTIVE = "12 November 2026";
+const EFFECTIVE = "23 December 2026";
 
 /** Every outbound request the app can make, and what triggers it. */
 const outbound = [
@@ -102,7 +102,8 @@ const local = [
   ["Browser tabs", "Read from the browsers you allow, shown in the notch, never stored or transmitted."],
   ["Face Unlock", "Off until you turn it on (Pro). Eyebrow keeps a set of numbers derived from each scan of your face, never a photo, and never records video. It also keeps the Mac password you give it, so it can type it at the lock screen. Both are encrypted with a key held in this Mac's Keychain, which only Touch ID or your Mac password can release. They are never synced to iCloud and never leave your Mac. Face recognition runs on your Mac."],
   ["Claude Code sessions", "Off until you turn it on (Pro). Eyebrow adds its hooks to Claude Code's settings in the folder you choose, then reads the session events Claude Code writes there to show them in the notch. The events stay on your Mac and are deleted after a few minutes. Turning the feature off removes the hooks."],
-  ["Notes", "Notes you write in the Notes widget, with their formatting and any images you add, are saved as files in the app's own storage on your Mac. They are not synced and never sent anywhere."],
+  ["Notes", "Notes you write in the Notes widget, with their formatting and any images you add, are saved as files in the app's own storage on your Mac. Eyebrow doesn't sync them or send them anywhere. If you ask Siri for a note, macOS passes that note's text to Siri to answer you (see Siri and Shortcuts)."],
+  ["Siri and Shortcuts", "When you ask Siri to do something in Eyebrow, or run one of its Shortcuts actions, Eyebrow gives macOS only what that request needs: the time left on your timer, the names of your speakers, or the notes that match what you asked for. Apple handles Siri requests under its own privacy policy, and some may be processed on Apple's servers. Your notes are not added to Spotlight's index, and we never see any of it. Nothing is shared if you don't use Siri or Shortcuts with Eyebrow, except the names of your speakers, which macOS keeps on your Mac so Siri can recognise them."],
   ["Builds", "The GitHub and GitLab access tokens you give Builds are kept in this Mac's Keychain and sent only to the service they belong to. To find dev servers, Eyebrow checks the usual development ports on this Mac only (localhost); nothing about them leaves your Mac."],
   ["Colour picker", "The colour you're working on and your last 12 colours, kept in the app's settings. Picking from the screen uses macOS's own colour sampler, which reads only the pixel you click."],
   ["Settings", "Your preferences, stored in the app's own settings on your Mac."],

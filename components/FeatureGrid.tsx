@@ -47,6 +47,11 @@ export default function FeatureGrid() {
                 <Icon name={f.icon} size={20} />
                 <span>{f.group}</span>
                 {f.pro && <span className="feat-list__pro">Pro</span>}
+                {f.soon && (
+                  <span className="feat-list__soon">
+                    {f.soon === "update" ? "Update coming soon" : "Coming soon"}
+                  </span>
+                )}
               </p>
               <h3>{f.title}</h3>
               <p className="feat-list__body">{f.body}</p>

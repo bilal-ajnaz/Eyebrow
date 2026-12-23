@@ -57,6 +57,13 @@ export const features: Feature[] = [
     body: "Keep your Mac awake for 30 minutes, 1, 2 or 4 hours, or until you turn it off. Start it from a widget or the menu bar.",
   },
   {
+    group: "System",
+    icon: "message",
+    title: "Ask Siri",
+    body: "“Keep my Mac awake for 1 hour with Eyebrow.” Start and pause timers, add a note, run a speed test, switch speakers, mute your mic or open a tab by asking Siri, or build the same actions into Shortcuts. On macOS 27, Siri AI also takes timers of any length and can find, rename and add to your notes.",
+    soon: "new",
+  },
+  {
     group: "Files",
     icon: "tray",
     title: "The Shelf",
@@ -245,7 +252,7 @@ export const plans: Plan[] = [
     name: "Free",
     summary: "Every feature on this page not marked Pro, with no trial and no time limit.",
     items: [
-      "Twenty-three of the twenty-seven features, all twenty-three widgets",
+      "Twenty-four of the twenty-eight features, all twenty-three widgets",
       "Up to four tabs, across the top",
       "Claude Code and Codex status in the closed notch",
       "Clipboard history: your last 500 items",
