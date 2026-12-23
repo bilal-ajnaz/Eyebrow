@@ -52,6 +52,15 @@
 .feat-tablist__name { font-weight: 600; color: var(--color-ink); }
 .feat-tablist__body { color: var(--color-ink-2); }
 
+/* ---------- siri ---------- */
+.feat-siri { padding-top: var(--section-gap); }
+.feat-siri__soon { margin-bottom: var(--space-sm); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.feat-siri__list { margin: 0; }
+.feat-siri__list div { padding: var(--space-sm) 0; border-top: var(--rule-hair) solid var(--color-rule); }
+.feat-siri__list div:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.feat-siri__list dt { font-weight: 600; color: var(--color-ink); }
+.feat-siri__list dd { margin: var(--space-3xs) 0 0; color: var(--color-ink-2); }
+
 /* ---------- close ---------- */
 .feat-close { padding-block: var(--section-gap) var(--section-gap); }
 .feat-close__grid { align-items: end; row-gap: var(--space-xl); padding-top: var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }

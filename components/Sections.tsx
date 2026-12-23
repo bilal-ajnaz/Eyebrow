@@ -3,6 +3,7 @@ import FeatureGrid from "./FeatureGrid";
 import Mac from "./landing/Mac";
 import Shot from "./landing/Shot";
 import { widgets, tabs } from "@/lib/features";
+import { siriLive, siriPhrases } from "@/lib/siri";
 
 /** The full feature list, behind its filter. The page head above it says
     what it is, so its own heading is for screen readers only. */
@@ -109,6 +110,59 @@ export function Widgets() {
           </li>
         ))}
       </ul>
+    </section>
+  );
+}
+
+export function Siri() {
+  return (
+    <section className="feat-siri wrap" id="siri" aria-labelledby="feat-siri-title">
+      <div className="grid feat-tabs__grid">
+        <div className="section-head feat-tabs__head">
+          {!siriLive && <p className="feat-siri__soon">Coming soon, in version 5.2</p>}
+          <h2 id="feat-siri-title">Ask Siri to do it.</h2>
+          <p>
+            Say or type a phrase, and Eyebrow does it without you opening the
+            notch first. The phrases are in English for now, and all of them
+            are free.
+          </p>
+          <ul className="feat-keys">
+            <li>
+              <Icon name="sparkle" size={18} />
+              <span>
+                On macOS 27, Eyebrow gives Siri AI its timer and notes: named
+                timers of any length up to 24 hours, and notes you can find,
+                rename, pin and add to.
+              </span>
+            </li>
+            <li>
+              <Icon name="link" size={18} />
+              <span>
+                The same actions are in the Shortcuts app and Spotlight, along
+                with two more: start the teleprompter, and pick a colour from
+                the screen.
+              </span>
+            </li>
+            <li>
+              <Icon name="lock" size={18} />
+              <span>
+                Siri gets only what your request needs. Your notes are not
+                added to Spotlight&apos;s index.{" "}
+                <a className="textlink" href="/privacy">Read the privacy policy</a>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <dl className="feat-siri__list feat-tabs__side">
+          {siriPhrases.map((p) => (
+            <div key={p.say}>
+              <dt>“{p.say}”</dt>
+              <dd>{p.does}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
     </section>
   );
 }

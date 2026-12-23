@@ -1,3 +1,5 @@
+import { siriLive } from "./siri";
+
 export type Feature = {
   title: string;
   body: string;
@@ -61,7 +63,7 @@ export const features: Feature[] = [
     icon: "message",
     title: "Ask Siri",
     body: "“Keep my Mac awake for 1 hour with Eyebrow.” Start and pause timers, add a note, run a speed test, switch speakers, mute your mic or open a tab by asking Siri, or build the same actions into Shortcuts. On macOS 27, Siri AI also takes timers of any length and can find, rename and add to your notes.",
-    soon: "new",
+    soon: siriLive ? undefined : "new",
   },
   {
     group: "Files",
@@ -295,6 +297,14 @@ export const faqs = [
   {
     q: "Does my data leave my Mac?",
     a: "Almost none of it. There is no account, no telemetry and no server of ours to send anything to. Your clipboard, shelf, screenshots, notes and calendar stay local, and transcription runs on Apple's on-device recogniser. A few optional features do reach out, because they can't work otherwise: Weather sends your approximate coordinates to Open-Meteo, Lyrics sends the track title and artist to LRCLIB, sports scores come from ESPN, Builds reads your CI runs from GitHub or GitLab with the token you give it, and Speed Test measures against Cloudflare. With Pro, iCloud sync (off until you turn it on) keeps your Shelf and clipboard in your own private iCloud, which we cannot read. The privacy policy lists every request in full.",
+  },
+  {
+    q: "Does Eyebrow work with Siri?",
+    a: `${siriLive ? "Yes." : "It will from version 5.2, which is coming soon."} You can ask Siri to run a timer, keep your Mac awake, add a note, run a speed test, switch speakers, mute your microphone or open a page of the notch. The phrases are in English for now and include the word Eyebrow; Settings › Shortcuts in the app lists some to try. The same actions are in the Shortcuts app and Spotlight. On macOS 27, Eyebrow also gives Siri AI its timer and notes. All of it is free.`,
+  },
+  {
+    q: "What can Siri see in Eyebrow?",
+    a: "Only what your request needs, such as the time left on your timer, or a note you ask for. macOS also keeps the names of your speakers on your Mac, so Siri can recognise them. Your notes are not added to Spotlight's index. Apple handles Siri requests under its own privacy policy, and we never see them.",
   },
   {
     q: "Do I need a Mac with a notch?",

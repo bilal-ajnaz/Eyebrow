@@ -1,9 +1,10 @@
 import "./features.css";
 import "./guide.css";
 import type { Metadata } from "next";
-import { Features, Tabs, Widgets } from "@/components/Sections";
+import { Features, Siri, Tabs, Widgets } from "@/components/Sections";
 import { features, widgets, tabs } from "@/lib/features";
 import { site } from "@/lib/site";
+import { siriPhrases } from "@/lib/siri";
 import ShelfDemo from "@/components/guide/ShelfDemo";
 import ClipboardDemo from "@/components/guide/ClipboardDemo";
 import WidgetsDemo from "@/components/guide/WidgetsDemo";
@@ -56,6 +57,7 @@ const jumps = [
   { href: "#features", label: "Features", count: features.length },
   { href: "#widgets", label: "Widgets", count: widgets.length },
   { href: "#tabs", label: "Tabs", count: tabs.length },
+  { href: "#siri", label: "Siri phrases", count: siriPhrases.length },
 ];
 
 export default function FeaturesPage() {
@@ -112,6 +114,7 @@ export default function FeaturesPage() {
       <Features />
       <Widgets />
       <Tabs />
+      <Siri />
 
       <section className="feat-close wrap" aria-labelledby="feat-close-title">
         <div className="grid feat-close__grid">
