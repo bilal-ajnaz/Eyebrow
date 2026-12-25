@@ -9,39 +9,39 @@ export const metadata: Metadata = {
     "What Eyebrow stores on your Mac, the optional features that contact a third party, and what we never collect. No account, no analytics, no ads.",
 };
 
-const EFFECTIVE = "23 December 2026";
+const EFFECTIVE = "25 December 2026";
 
 /** Every outbound request the app can make, and what triggers it. */
 const outbound = [
   {
     service: "Open-Meteo",
     sent: "Your approximate coordinates, at roughly kilometre accuracy",
-    when: "Every 30 minutes while Weather is switched on",
-    off: "Settings › Weather, or deny Location access",
+    when: "Every 30 minutes, once you have allowed Location for weather",
+    off: "Deny Location access in System Settings",
   },
   {
     service: "Apple (geocoding)",
     sent: "The same coordinates, to turn them into a place name",
-    when: "Once per location change, while Weather is switched on",
-    off: "Settings › Weather, or deny Location access",
+    when: "When your location changes, once you have allowed Location for weather",
+    off: "Deny Location access in System Settings",
   },
   {
     service: "LRCLIB",
     sent: "The title and artist of the track playing",
     when: "On track change, while Lyrics is switched on",
-    off: "Settings › Media › Lyrics",
+    off: "Settings › Now Playing › Show lyrics",
   },
   {
     service: "ESPN",
     sent: "Nothing about you: a request for public scoreboard data",
-    when: "While sports in Live Widgets is switched on",
-    off: "Settings › Widgets › Live Widgets",
+    when: "While live scores are switched on (on by default)",
+    off: "Settings › Tabs & Widgets › Track NFL, NBA & MLB scores",
   },
   {
     service: "CoinGecko",
     sent: "Nothing about you: a request for the current Bitcoin and Ethereum prices",
-    when: "While crypto prices in Live Widgets is switched on (off by default)",
-    off: "Settings › Widgets › Live Widgets",
+    when: "While crypto prices are switched on (off by default)",
+    off: "Settings › Tabs & Widgets › Track BTC & ETH prices",
   },
   {
     service: "GitHub",
@@ -62,22 +62,16 @@ const outbound = [
     off: "Don't start a test, or remove the widget",
   },
   {
-    service: "Your media app's artwork host",
-    sent: "Nothing about you: a request for the artwork image your media app points at",
-    when: "While playing something whose artwork is a remote URL",
-    off: "Applies only to sources that supply remote artwork",
+    service: "Spotify's artwork host",
+    sent: "Nothing about you: a request for the cover of the track playing",
+    when: "On track change, while Spotify is your music source",
+    off: "Settings › Now Playing: choose Apple Music",
   },
   {
     service: "LottieFiles",
     sent: "Nothing about you: a request for a default animation file",
-    when: "When a visualiser has no local animation file",
-    off: "Choose a visualiser with a local file",
-  },
-  {
-    service: "GitHub Pages",
-    sent: "Nothing about you: a request for the update feed",
-    when: "On update checks",
-    off: "Settings › General › automatic update checks",
+    when: "Only if you turned the music bars off in an older version, which shows this animation in their place",
+    off: "Applies only to that old setting; new installs never make this request",
   },
   {
     service: "Apple App Store (StoreKit)",
@@ -86,10 +80,10 @@ const outbound = [
     off: "Cannot be switched off; it carries no personal data from the app",
   },
   {
-    service: "Apple iCloud (CloudKit)",
-    sent: "Your clipboard history and Shelf items, to the private iCloud database of your own Apple Account, not to us",
+    service: "Apple iCloud",
+    sent: "The text, links and colours in your clipboard history (up to the latest 200), the notes and links on your Shelf, and your accent colour, volume HUD and clipboard retention settings, to your own iCloud account, not to us. Files, images and screenshots are not synced",
     when: "While iCloud sync is switched on (Pro, off by default)",
-    off: "Settings › Pro › iCloud sync, or sign out of iCloud",
+    off: "Settings › General › iCloud sync, or sign out of iCloud",
   },
 ];
 
@@ -117,6 +111,7 @@ const permissions = [
   ["Camera", "For the mirror preview in the notch and, if you turn on Face Unlock, to recognise your face when your Mac is locked. Video is never recorded or sent anywhere."],
   ["Automation", "To control Music and Spotify, and to list and switch tabs in Safari, Chrome and Brave."],
   ["Screenshots folder", "The one folder you choose, so new screenshots can be picked up from it. Eyebrow does not record your screen."],
+  ["Downloads folder", "To show the name and progress of files your browser is downloading. Eyebrow never reads or uploads what is in them."],
   ["Notifications", "To alert you when a focus timer ends, and when a build you follow in Builds fails."],
   ["Location", "To fetch weather for where you are."],
   ["Bluetooth", "To read the battery level of connected devices."],
@@ -151,7 +146,7 @@ export default function PrivacyPage() {
                 Six optional features contact a third party, because they
                 cannot work otherwise: <strong>Weather</strong>,{" "}
                 <strong>Lyrics</strong>, <strong>sports scores</strong> and{" "}
-                <strong>crypto prices</strong> in Live Widgets,{" "}
+                <strong>crypto prices</strong>,{" "}
                 <strong>Builds</strong>, which reads your CI runs from GitHub or
                 GitLab with a token you give it, and <strong>Speed Test</strong>.
                 Each is listed in full below, and each can be switched off.
@@ -159,8 +154,9 @@ export default function PrivacyPage() {
               <p>
                 Eyebrow Pro changes none of that. The purchase is handled by
                 Apple, and the optional <strong>iCloud sync</strong> it adds
-                stores your Shelf and clipboard in your own iCloud account,
-                where we cannot read them. It is off until you turn it on.
+                stores copied text, links and colours, your Shelf notes and
+                links, and a few settings in your own iCloud account, where we
+                cannot read them. It is off until you turn it on.
               </p>
               <p>
                 <strong>Face Unlock</strong>, if you turn it on, keeps your
@@ -182,9 +178,10 @@ export default function PrivacyPage() {
             All of the following is read and stored locally, in the app&apos;s
             own storage on your machine. None of it is uploaded, and none of it
             is readable by us. The one exception is opt-in: with Pro, you can
-            switch on iCloud sync, and your clipboard history and Shelf items
-            are then also kept in your own private iCloud database, encrypted
-            by Apple and readable only by your devices.
+            switch on iCloud sync, and the text, links and colours you copy,
+            your Shelf notes and links, and a few settings are then also kept
+            in your own iCloud account, where we cannot read them. Files,
+            images and screenshots stay on your Mac.
           </p>
           <dl className="policy__list">
             {local.map(([term, body]) => (
@@ -268,10 +265,10 @@ export default function PrivacyPage() {
             Because everything is local, deleting Eyebrow deletes your data
             with it. There is no copy of it anywhere else, and no request you
             need to send us to have it erased. If you switched on iCloud sync,
-            the synced copy lives in your iCloud account, not with us: turn
-            sync off in Settings › Pro to stop syncing, and remove the stored
-            data from System Settings › iCloud › Manage Storage, or from the
-            same Pro pane.
+            the synced copy lives in your iCloud account, not with us. Items you
+            delete in Eyebrow while sync is on are removed from iCloud too, so
+            to empty it, delete your clips and Shelf items first, then turn
+            sync off in Settings › General.
           </p>
 
           <h2>Children</h2>

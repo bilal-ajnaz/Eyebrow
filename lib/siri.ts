@@ -1,7 +1,8 @@
 /**
- * Set to true once Eyebrow 5.2 is live on the App Store. It takes the
- * "Coming soon" label off Ask Siri everywhere and drops the "From version
- * 5.2" wording.
+ * Set to true once a version with Siri (5.2 or later) is live on the App
+ * Store. It takes the "Coming soon" label off Ask Siri everywhere and drops
+ * the "next update" wording. The copy names no version number, because the
+ * first release with Siri may not be 5.2.
  */
 export const siriLive = false;
 

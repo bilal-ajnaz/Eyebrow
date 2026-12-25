@@ -103,7 +103,6 @@ export default function ThemeRail() {
     <section className="themes" id="themes" aria-labelledby="themes-title">
       <div className="wrap themes__head">
         <div className="section-head">
-          <p className="kicker">Themes</p>
           <h2 id="themes-title">Dress the notch. Then the whole site.</h2>
           <p>Whichever theme is in the middle, this site wears it. In the app they’re in Settings › Appearance.</p>
         </div>

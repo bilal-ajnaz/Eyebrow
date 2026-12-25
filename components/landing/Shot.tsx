@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 
 /* One of the app's own renders, at its natural size (w, in CSS px) and
-   shrinking with the column. The PNGs are @2x, so width/height are 2 × w. */
+   shrinking with the column. The files are @2x, so width/height are 2 × w. */
 export default function Shot({
   src,
   w,

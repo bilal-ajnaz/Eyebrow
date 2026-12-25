@@ -65,7 +65,6 @@ export default function FeaturesPage() {
     <>
       <section className="page-head" aria-labelledby="features-title">
         <div className="wrap">
-          <p className="kicker">The complete feature guide</p>
           <h1 id="features-title">Try the notch before you download it.</h1>
           <p>
             The Shelf, the clipboard, widgets and screenshots work right here on
@@ -88,11 +87,10 @@ export default function FeaturesPage() {
       </section>
 
       <div id="try" className="try">
-        {demos.map(({ id, title, body, steps, note, wide, Demo }, i) => (
+        {demos.map(({ id, title, body, steps, note, wide, Demo }) => (
           <section key={id} id={id} className="try__item" aria-labelledby={`${id}-title`}>
             <div className={`wrap try__grid${wide ? " try__grid--wide" : ""}`}>
               <div className="try__text">
-                <p className="try__num num">0{i + 1}</p>
                 <h2 id={`${id}-title`}>{title}</h2>
                 <p>{body}</p>
                 <ol className="try__steps">

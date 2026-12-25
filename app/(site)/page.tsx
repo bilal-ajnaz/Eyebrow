@@ -28,12 +28,6 @@ export default function Home() {
 
       <section className="price" id="price" aria-labelledby="price-title">
         <div className="wrap">
-          <figure className="edge price__edge">
-            <Mac top notch={0.42}>
-              <Shot src="closed-stacked-activities.png" w={372} width={744} height={72} alt="Music in the notch, with a timer and a download in small notches either side" />
-            </Mac>
-            <figcaption>With Pro, a timer and a download stack beside the music.</figcaption>
-          </figure>
           <h2 id="price-title">{site.pro.price}, once.</h2>
           <p className="price__lede">Eyebrow is free. Pro comes with a three-day trial.</p>
           <div className="grid price__lists">
@@ -57,7 +51,7 @@ export default function Home() {
             </div>
             <dl className="facts">
               <div><dt>No account</dt><dd>Nothing to sign up for.</dd></div>
-              <div><dt>No telemetry</dt><dd>Only weather, lyrics and scores go online.</dd></div>
+              <div><dt>No telemetry</dt><dd>Only features that need the internet use it.</dd></div>
               <div><dt>About 50&nbsp;MB</dt><dd>Of memory at idle.</dd></div>
             </dl>
           </div>
@@ -66,18 +60,14 @@ export default function Home() {
 
       <section className="close" aria-labelledby="close-title">
         <div className="wrap">
+          <h2 id="close-title">Free on the Mac App Store.</h2>
+          <a className="btn" href={site.appStoreUrl}>Download on the Mac App Store</a>
+          <p className="close__note">{site.minMacOS} or later. Apple silicon and Intel, notch or not.</p>
           <figure className="edge close__mac">
-            <Mac>
-              <Shot src="open-home-lyrics.png" w={640} width={1280} height={483} alt="Home with the current lyric under Golden Hour Drive by Nova Lane" />
+            <Mac top>
+              <Shot src="open-home-lyrics.webp" w={640} width={1280} height={483} alt="Home with the current lyric under Golden Hour Drive by Nova Lane" />
             </Mac>
           </figure>
-          <div className="grid close__grid">
-            <h2 id="close-title">Free on the Mac App Store.</h2>
-            <div className="close__act">
-              <a className="btn" href={site.appStoreUrl}>Download on the Mac App Store</a>
-              <p className="hero__note">{site.minMacOS} or later. Apple silicon and Intel, notch or not.</p>
-            </div>
-          </div>
         </div>
       </section>
     </>

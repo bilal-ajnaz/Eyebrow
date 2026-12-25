@@ -13,19 +13,19 @@ import { site } from "@/lib/site";
    Windows too short to pin show the three screens one after another. */
 
 const items = [
-  { id: "home", h: 468, label: "Home", src: "open-home-calendar.png", hue: 18, body: "The song, the weather and your next meeting, with Join.", alt: "Home with the calendar card: a week strip, today's events and a Join button" },
-  { id: "shelf", h: 468, label: "Shelf", src: "open-shelf.png", hue: 268, body: "Drop files on the notch to hold them for later, or AirDrop them from there.", alt: "The Shelf holding three files, with an AirDrop target on the left" },
-  { id: "clipboard", h: 468, label: "Clipboard", src: "open-clipboard.png", hue: 160, body: "Text, links, colours and images you copied, one ⇧ ⌘ C away.", alt: "Clipboard history with filters and copied text, a pinned link, a colour, an image and a file" },
-  { id: "widgets", h: 468, label: "Widgets", src: "widgets-day.png", hue: 225, body: "Clock, calendar, reminders, battery and weather, laid out your way.", alt: "A widget page: time and weather, today's calendar, reminders, battery, clock and weather" },
-  { id: "screenshot", h: 468, label: "Screenshots", src: "open-screenshot.png", hue: 335, body: "Each one lands here first: copy it, mark it up, pull the text out or save it.", alt: "A fresh screenshot in the notch with Copy, Annotate, Text and Save" },
-  { id: "claude", h: 432, label: "Claude Code", src: "open-claude-approval.png", hue: 40, body: "When a session wants to run a command, Allow and Deny appear up top.", alt: "Claude Code in eyebrow-website asks to run npm run build, with Deny and Allow buttons" },
-  { id: "meeting", h: 374, label: "Meetings", src: "open-meeting-reminder.png", hue: 255, body: "A reminder drops down before the meeting starts, with the link to join.", alt: "A meeting reminder for Design Review with a Join button" },
-  { id: "call", h: 256, label: "Calls", src: "open-call-tab.png", hue: 150, body: "Mute, camera and leave for the call you are on.", alt: "The call tab with Mute, Camera and Leave" },
-  { id: "notes", h: 468, label: "Notes", src: "open-notes-composer.png", hue: 80, body: "The Notes widget: bold, lists, links and images, all kept on your Mac.", alt: "A note being edited in the notch, with a formatting toolbar and a bulleted list" },
-  { id: "colour", h: 478, label: "Colour picker", src: "open-colour-picker.png", hue: 20, body: "The colour picker widget: pick off the screen, check contrast, copy.", alt: "The colour picker: a shade square, a hue slider, contrast grades on white and black, and HEX, RGB and HSL values" },
-  { id: "builds", h: 468, label: "Builds", src: "open-builds.png", hue: 250, body: "The Builds widget: did the pipeline pass on GitHub or GitLab?", alt: "Builds: GitHub and GitLab runs, one running and one failed, with All, GitHub, GitLab and Local filters" },
-  { id: "weather", h: 374, label: "Weather", src: "open-weather.png", hue: 205, body: "Now, and the next few hours.", alt: "The weather tab: temperature, conditions and an hourly forecast" },
-  { id: "audio", h: 408, label: "Audio", src: "open-audio.png", hue: 300, body: "Volume, the output device and the microphone, in one place.", alt: "The audio tab: volume, output devices and input" },
+  { id: "home", h: 468, label: "Home", src: "open-home-calendar.webp", hue: 18, body: "The song, the weather and your next meeting, with Join.", alt: "Home with the calendar card: a week strip, today's events and a Join button" },
+  { id: "shelf", h: 468, label: "Shelf", src: "open-shelf.webp", hue: 268, body: "Drop files on the notch to hold them for later, or AirDrop them from there.", alt: "The Shelf holding three files, with an AirDrop target on the left" },
+  { id: "clipboard", h: 468, label: "Clipboard", src: "open-clipboard.webp", hue: 160, body: "Text, links, colours and images you copied, one ⇧ ⌘ C away.", alt: "Clipboard history with filters and copied text, a pinned link, a colour, an image and a file" },
+  { id: "widgets", h: 468, label: "Widgets", src: "widgets-day.webp", hue: 225, body: "Clock, calendar, reminders, battery and weather, laid out your way.", alt: "A widget page: time and weather, today's calendar, reminders, battery, clock and weather" },
+  { id: "screenshot", h: 468, label: "Screenshots", src: "open-screenshot.webp", hue: 335, body: "Each one lands here first: copy it, mark it up, pull the text out or save it.", alt: "A fresh screenshot in the notch with Copy, Annotate, Text and Save" },
+  { id: "claude", h: 432, label: "Claude Code", src: "open-claude-approval.webp", hue: 40, body: "When a session wants to run a command, Allow and Deny appear up top.", alt: "Claude Code in eyebrow-website asks to run npm run build, with Deny and Allow buttons" },
+  { id: "meeting", h: 374, label: "Meetings", src: "open-meeting-reminder.webp", hue: 255, body: "A reminder drops down before the meeting starts, with the link to join.", alt: "A meeting reminder for Design Review with a Join button" },
+  { id: "call", h: 256, label: "Calls", src: "open-call-tab.webp", hue: 150, body: "Mute, camera and leave for the call you are on.", alt: "The call tab with Mute, Camera and Leave" },
+  { id: "notes", h: 468, label: "Notes", src: "open-notes-composer.webp", hue: 80, body: "The Notes widget: bold, lists, links and images, all kept on your Mac.", alt: "A note being edited in the notch, with a formatting toolbar and a bulleted list" },
+  { id: "colour", h: 478, label: "Colour picker", src: "open-colour-picker.webp", hue: 20, body: "The colour picker widget: pick off the screen, check contrast, copy.", alt: "The colour picker: a shade square, a hue slider, contrast grades on white and black, and HEX, RGB and HSL values" },
+  { id: "builds", h: 468, label: "Builds", src: "open-builds.webp", hue: 250, body: "The Builds widget: did the pipeline pass on GitHub or GitLab?", alt: "Builds: GitHub and GitLab runs, one running and one failed, with All, GitHub, GitLab and Local filters" },
+  { id: "weather", h: 374, label: "Weather", src: "open-weather.webp", hue: 205, body: "Now, and the next few hours.", alt: "The weather tab: temperature, conditions and an hourly forecast" },
+  { id: "audio", h: 408, label: "Audio", src: "open-audio.webp", hue: 300, body: "Volume, the output device and the microphone, in one place.", alt: "The audio tab: volume, output devices and input" },
 ] as const;
 
 const N = items.length;
@@ -125,6 +125,11 @@ const hueAt = (p: number) => {
   return (a + d * (p - i) + 360) % 360;
 };
 
+/* How long the stage takes to catch up with the scroll, in ms. */
+const GLIDE = 95;
+/* The stage sticks under the bar, not under the window's edge. */
+const barOf = (stage: HTMLElement) => parseFloat(getComputedStyle(stage).top) || 0;
+
 type Rect = { x: number; y: number; w: number };
 type View = { phase: "hero" | "feat" | "tabs"; on: number; turned: boolean };
 
@@ -185,6 +190,7 @@ export default function NotchStory() {
   const gooDrop = useRef<SVGEllipseElement>(null);
   const gooEdge = useRef<SVGPathElement>(null);
   const gooTail = useRef<SVGCircleElement>(null);
+  const at = useRef<number | null>(null);
   const [view, setView] = useState<View>({ phase: "hero", on: 0, turned: false });
   const viewRef = useRef(view);
 
@@ -284,12 +290,20 @@ export default function NotchStory() {
     dot.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${ang.toFixed(2)})`);
   }, []);
 
-  const update = useCallback(() => {
+  /* Draws the stage, and says whether it still has some way to go. The stage follows the
+     scroll rather than copying it: each frame closes part of the gap, so the steps of a
+     mouse wheel come out as one movement. */
+  const update = useCallback((dt: number): boolean => {
     const s = story.current;
     const st = stage.current;
-    if (!s || !st || !pinned.current) return;
+    if (!s || !st || !pinned.current) return false;
     const H = st.offsetHeight || window.innerHeight;
-    const t = clamp(-s.getBoundingClientRect().top / H, 0, AT.end);
+    const to = clamp((barOf(st) - s.getBoundingClientRect().top) / H, 0, AT.end);
+    const gap = to - (at.current ?? to);
+    // A jump (a link, the End key, coming back to the page) lands straight away.
+    const there = still.current || Math.abs(gap) < 0.0006 || Math.abs(gap) > 1.5;
+    const t = there ? to : to - gap * Math.exp(-dt / GLIDE);
+    at.current = t;
 
     const intro = seg(t, "intro");
     const move = seg(t, "move");
@@ -335,9 +349,9 @@ export default function NotchStory() {
     tabShots.current.forEach((img, i) => cut(img, TAB_H[i]));
 
     const vis = {
-      hero: 1 - clamp(intro / 0.55),
-      feat: clamp((intro - 0.45) / 0.55) * (1 - clamp(move / 0.55)),
-      tabs: clamp((move - 0.35) / 0.5),
+      hero: 1 - clamp(intro / 0.42),
+      feat: clamp((intro - 0.46) / 0.42) * (1 - clamp(move / 0.4)),
+      tabs: clamp((move - 0.44) / 0.42),
     };
     for (const key of ["hero", "feat", "tabs"] as const) {
       const el = layers.current[key];
@@ -357,7 +371,9 @@ export default function NotchStory() {
     if (track.current) track.current.style.transform = `translate3d(${(1 - vis.feat) * 48 - p * stride.current}px, 0, 0)`;
     cards.current.forEach((c, i) => {
       if (!c) return;
-      c.style.opacity = String(1 - clamp(Math.abs(i - p) * 0.3, 0, 0.6));
+      const near = 1 - clamp(Math.abs(i - p));
+      c.style.opacity = String(0.42 + 0.58 * near);
+      c.style.setProperty("--near", near.toFixed(3));
     });
 
     // The colour behind the strip, and the wallpaper in its Mac, flow from one feature's hue into the next.
@@ -365,8 +381,6 @@ export default function NotchStory() {
     st.style.setProperty("--h2", hueAt(Math.min(N - 1, p + 1.2)).toFixed(1));
     if (bg.current) {
       bg.current.style.opacity = String(vis.feat);
-      bg.current.style.setProperty("--bx", `${20 + Math.sin(p * 0.9) * 14}%`);
-      bg.current.style.setProperty("--by", `${70 + Math.cos(p * 0.7) * 16}%`);
     }
 
     // The tabs: the selection steps along the row, then the row swings down into a column.
@@ -376,19 +390,19 @@ export default function NotchStory() {
     const pivot = { x: lerp(ROW.x, COL.x, turn), y: lerp(ROW.y, COL.y, turn) };
     const step = lerp(ROW.step, COL.step, turn);
     const ang = (turn * Math.PI) / 2;
-    const at = (i: number) => ({ x: pivot.x + Math.cos(ang) * step * i, y: pivot.y + Math.sin(ang) * step * i - climb * COL.step });
+    const spot = (i: number) => ({ x: pivot.x + Math.cos(ang) * step * i, y: pivot.y + Math.sin(ang) * step * i - climb * COL.step });
     // Down the side, icons fade at the column's ends instead of spilling out of the notch.
     const edge = (y: number) => lerp(1, clamp((y - COL_TOP) / 34) * clamp((COL_BOTTOM - y) / 34), turn);
     const iconSize = 48 * unit;
     icons.current.forEach((el, i) => {
       if (!el) return;
-      const q = at(i);
+      const q = spot(i);
       const shown = i < ROW_TABS ? 1 : clamp((turn - 0.5) * 2);
       el.style.transform = px(q.x, q.y, iconSize);
       el.style.opacity = String((0.62 + 0.36 * clamp(1 - Math.abs(i - sel))) * shown * edge(q.y));
     });
     if (pill.current) {
-      const q = at(sel);
+      const q = spot(sel);
       const w = lerp(74, 72, turn) * unit;
       const h = lerp(38, 42, turn) * unit;
       pill.current.style.width = `${w}px`;
@@ -420,6 +434,7 @@ export default function NotchStory() {
       viewRef.current = next;
       setView(next);
     }
+    return !there;
   }, [drip]);
 
   useEffect(() => {
@@ -431,9 +446,12 @@ export default function NotchStory() {
     motion.addEventListener("change", onMotion);
     const media = window.matchMedia("(min-height: 30rem)");
     let frame = 0;
-    const tick = () => {
-      frame = 0;
-      update();
+    let last = 0;
+    const tick = (now: number) => {
+      const dt = last ? Math.min(now - last, 50) : 16;
+      const more = update(dt);
+      last = more ? now : 0;
+      frame = more ? requestAnimationFrame(tick) : 0;
     };
     const onScroll = () => {
       if (!frame) frame = requestAnimationFrame(tick);
@@ -469,7 +487,7 @@ export default function NotchStory() {
     if (!s || !st) return;
     const next = clamp(i, 0, N - 1);
     const t = AT.wheel + (next / (N - 1)) * SEG.wheel;
-    const top = window.scrollY + s.getBoundingClientRect().top + t * st.offsetHeight + 1;
+    const top = window.scrollY + s.getBoundingClientRect().top - barOf(st) + t * st.offsetHeight + 1;
     const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     window.scrollTo({ top, behavior: smooth ? "smooth" : "auto" });
   };
@@ -497,21 +515,14 @@ export default function NotchStory() {
             className="story__layer story__hero"
           >
             <Slot id="hero">
-              <Shot src="open-home.png" w={640} width={1280} height={483} priority alt="Eyebrow's open notch: Golden Hour Drive by Nova Lane playing, 29°C, battery at 82% and Design Review next with a Join button" />
+              <Shot src="open-home.webp" w={640} width={1280} height={483} priority alt="Eyebrow's open notch: Golden Hour Drive by Nova Lane playing, 29°C, battery at 82% and Design Review next with a Join button" />
             </Slot>
             <div className="wrap story__body">
               <h1 id="hero-title">
                 {site.tagline}
-                <span className="free">
-                  <span className="visually-hidden"> Free.</span>
-                  <span className="free__word" aria-hidden="true">Free!</span>
-                  <span className="free__burst" aria-hidden="true">
-                    {Array.from({ length: 8 }, (_, i) => <i key={i} style={{ "--i": i } as CSSProperties} />)}
-                  </span>
-                </span>
               </h1>
-              <a className="btn story__download" href={site.appStoreUrl} aria-label="Download Eyebrow on the Mac App Store">
-                Download
+              <a className="btn story__download" href={site.appStoreUrl} aria-label="Download for free on the Mac App Store">
+                Download for free
                 <AppleLogo />
               </a>
               <p className="story__note">{site.minMacOS} or later</p>
@@ -529,16 +540,15 @@ export default function NotchStory() {
           >
             <div className="wrap story__featgrid">
               <div className="story__head">
-                <p className="kicker">Features</p>
                 <h2 id="wheel-title">Everything, one notch.</h2>
                 <Link className="story__guide" href="/features">
-                  Explore the complete feature guide
+                  See every feature
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m10.5 8.5 3.5 3.5-3.5 3.5" /></svg>
                 </Link>
               </div>
               <Mac className="story__mac">
                 <Slot id="feat">
-                  <Shot src="open-home-calendar.png" w={640} width={1280} height={468} alt="" />
+                  <Shot src="open-home-calendar.webp" w={640} width={1280} height={468} alt="" />
                 </Slot>
               </Mac>
               {/* Too short a window to pin: the features as a row to swipe through. */}
@@ -580,7 +590,7 @@ export default function NotchStory() {
                     aria-selected={i === featOn}
                     tabIndex={-1}
                     className="strip__card"
-                    style={{ opacity: 1 - Math.min(i * 0.3, 0.6) }}
+                    style={{ opacity: i ? 0.42 : 1, "--near": i ? 0 : 1 } as CSSProperties}
                     onClick={() => go(i)}
                   >
                     <b>{v.label}</b>
@@ -602,7 +612,6 @@ export default function NotchStory() {
           >
             <div className="wrap story__tabgrid">
               <div className="story__tabtext">
-                <p className="kicker">Tabs</p>
                 <h2 id="tabs-title">Across the top, or down the side.</h2>
                 <div className="story__facts" data-turned={view.turned}>
                   <p className="story__fact" data-for="row">
@@ -623,7 +632,7 @@ export default function NotchStory() {
               </div>
               <Mac className="story__mac">
                 <Slot id="tabs">
-                  <Shot src="open-vertical-tabs.png" w={640} width={1280} height={483} alt="The notch with its tabs moved into a column down the left side" />
+                  <Shot src="open-vertical-tabs.webp" w={640} width={1280} height={483} alt="The notch with its tabs moved into a column down the left side" />
                 </Slot>
               </Mac>
             </div>
@@ -654,7 +663,7 @@ export default function NotchStory() {
           <div ref={notch} className="story__notch" data-phase={view.phase} aria-hidden="true">
             <div ref={drop} className="story__drop">
               <div ref={body} className="story__fill" />
-              <img className="story__img" data-on={view.phase === "hero"} src="/landing/open-home.png" alt="" width={1280} height={483} fetchPriority="high" />
+              <img className="story__img" data-on={view.phase === "hero"} src="/landing/open-home.webp" alt="" width={1280} height={483} fetchPriority="high" />
               {items.map((v, i) => (
                 <img
                   key={v.id}
@@ -679,7 +688,7 @@ export default function NotchStory() {
                     }}
                     className="story__img"
                     data-on={tabOn === i}
-                    src={`/landing/story/${b}.png`}
+                    src={`/landing/story/${b}.webp`}
                     alt=""
                     width={1280}
                     height={TAB_H[i]}
@@ -694,13 +703,13 @@ export default function NotchStory() {
                       icons.current[i] = el;
                     }}
                     className="story__icon"
-                    src={`/landing/story/tab-${n}.png`}
+                    src={`/landing/story/tab-${n}.webp`}
                     alt=""
                     width={48}
                     height={48}
                   />
                 ))}
-                <img ref={live} className="story__icon story__icon--live" src="/landing/story/tab-live.png" alt="" width={56} height={56} />
+                <img ref={live} className="story__icon story__icon--live" src="/landing/story/tab-live.webp" alt="" width={56} height={56} />
               </div>
               {/* Over the tab captures too, so a cut-off one still has its edge. */}
               <div ref={rim} className="story__fill story__fill--rim" />

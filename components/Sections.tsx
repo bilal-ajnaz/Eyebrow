@@ -24,8 +24,8 @@ export function Tabs() {
           <h2 id="feat-tabs-title">Open it, and it&apos;s yours.</h2>
           <p>
             Hover, swipe with two fingers or press a shortcut, and the notch
-            opens. Choose which tabs live there, reorder them, rename them, and
-            have it remember the one you were last on.
+            opens. Choose which tabs live there, reorder them, name your Widgets
+            tabs, and have it remember the one you were last on.
           </p>
           <ul className="feat-keys">
             <li>
@@ -57,8 +57,8 @@ export function Tabs() {
             <li>
               <Icon name="eye" size={18} />
               <span>
-                Hide it on lock screen or during screen recording, and it steps
-                aside for full-screen video
+                Leave it out of screenshots, recordings and screen sharing, and
+                it steps aside for full-screen video
               </span>
             </li>
           </ul>
@@ -68,7 +68,7 @@ export function Tabs() {
           <figure className="edge">
             <Mac>
               <Shot
-                src="open-home.png"
+                src="open-home.webp"
                 w={640}
                 width={1280}
                 height={483}
@@ -119,7 +119,7 @@ export function Siri() {
     <section className="feat-siri wrap" id="siri" aria-labelledby="feat-siri-title">
       <div className="grid feat-tabs__grid">
         <div className="section-head feat-tabs__head">
-          {!siriLive && <p className="feat-siri__soon">Coming soon, in version 5.2</p>}
+          {!siriLive && <p className="feat-siri__soon">Coming soon, in the next update</p>}
           <h2 id="feat-siri-title">Ask Siri to do it.</h2>
           <p>
             Say or type a phrase, and Eyebrow does it without you opening the

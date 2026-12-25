@@ -1,10 +1,9 @@
-/* Hallmark · page: support · shares site.css: shape Hanging edges, theme custom, axes mid/grotesk-sans/cool, paper oklch(0.33 0.045 252), accent oklch(0.84 0.16 158), display Clash Grotesk, body Switzer · v2.0.0 */
 /* /support: the checks beside the form, then the questions. */
 
 .help { padding-block: var(--space-2xl) var(--section-gap-s); }
 .help__grid { align-items: start; row-gap: var(--space-3xl); }
 .help__aside { grid-column: 1 / span 5; }
-.help__main { grid-column: 7 / -1; padding: var(--space-xl); border-top: var(--bezel) solid var(--color-bezel); border-radius: 0 0 var(--radius-card) var(--radius-card); background: var(--color-paper-2); }
+.help__main { grid-column: 7 / -1; padding: var(--space-xl); border-radius: 24px; background: var(--color-paper-2); }
 .help__h { font: 600 var(--text-title)/1.2 var(--font-body); }
 .help__h--lg { font: 600 var(--text-section)/1.02 var(--font-display); letter-spacing: var(--tracking-display); }
 

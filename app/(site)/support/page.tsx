@@ -22,7 +22,7 @@ const faqJsonLd = {
 const before = [
   {
     title: "Check the feature is switched on",
-    body: "Almost everything in Eyebrow is off until you enable it. Open Settings from the notch and look at the pane for the feature you're expecting.",
+    body: "Some features, like lyrics and screenshots in the notch, are off until you turn them on. Open Settings from the notch and look at the pane for the feature you're expecting.",
   },
   {
     title: "Check the permission was granted",

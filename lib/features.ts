@@ -20,7 +20,7 @@ export const features: Feature[] = [
     group: "Media",
     icon: "music",
     title: "Now Playing, properly",
-    body: "Album art, scrubbing, shuffle and repeat, and a colour-matched spectrogram. Works with system Now Playing, Apple Music, Spotify and YouTube Music.",
+    body: "Album art, scrubbing, shuffle and repeat, and a colour-matched spectrogram. Works with Apple Music and Spotify: pick the one you use in Settings.",
   },
   {
     group: "Media",
@@ -31,14 +31,14 @@ export const features: Feature[] = [
   {
     group: "Media",
     icon: "text",
-    title: "Lyrics and visualisers",
-    body: "Lyrics under the artist name, player tinting from the artwork, blur behind the album art, and custom visualisers you can swap in.",
+    title: "Lyrics and artwork colours",
+    body: "The current lyric under the artist name, song details and controls tinted from the artwork, and a soft glow behind the album art.",
   },
   {
     group: "System",
     icon: "sliders",
     title: "HUD replacement",
-    body: "Volume changes stop covering your work. Hierarchical or gradient styling, optional glow, accent tinting, inline or full. Pro adds custom colours and themes.",
+    body: "Volume changes show in the notch instead of covering your work. Below the notch or beside it, in a solid or gradient bar, with an optional glow and accent tint. Pro adds custom colours and HUD themes.",
   },
   {
     group: "System",
@@ -51,6 +51,13 @@ export const features: Feature[] = [
     icon: "cpu",
     title: "System Monitor widget",
     body: "A widget for CPU, memory, network and more. Click it and it fills the notch with eight live readings: CPU with a graph, GPU, memory, swap, free storage, network and disk speeds, and power, with the battery, how hot the Mac is running and Low Power mode. It only measures while it's on screen, so it costs nothing in the background.",
+  },
+  {
+    group: "System",
+    icon: "widgets",
+    title: "Themes",
+    body: "Change the look of the whole notch: Liquid Glass, Retro, B&W, Compact, Midnight or Neon. Anyone can preview them in Settings › Appearance; Pro lets you wear one.",
+    pro: true,
   },
   {
     group: "System",
@@ -144,6 +151,12 @@ export const features: Feature[] = [
     icon: "cloud",
     title: "Weather",
     body: "Current conditions and temperature in the notch, in Celsius or Fahrenheit. Uses your approximate location to fetch a forecast from Open-Meteo.",
+  },
+  {
+    group: "Calls",
+    icon: "camera",
+    title: "Mirror",
+    body: "A button in the open notch shows your camera, so you can check how you look before a call. Round or square. Nothing is recorded.",
   },
   {
     group: "Audio",
@@ -243,7 +256,7 @@ export type Plan = {
 /**
  * Free vs Pro. Pro never takes anything away from Free — it raises three
  * ceilings (clipboard history, widget pages, tabs) and adds what did not
- * exist before (Face Unlock, vertical tabs, live activities and the Live
+ * exist before (themes, Face Unlock, vertical tabs, live activities and the Live
  * tab with Claude Code sessions, the floating shelf and Shelf file tools, the meeting reminder, custom
  * HUD colours and themes, iCloud sync, icon packs with a custom Widgets tab
  * icon).
@@ -254,7 +267,7 @@ export const plans: Plan[] = [
     name: "Free",
     summary: "Every feature on this page not marked Pro, with no trial and no time limit.",
     items: [
-      "Twenty-four of the twenty-eight features, all twenty-three widgets",
+      "Twenty-five of the thirty features, all twenty-three widgets",
       "Up to four tabs, across the top",
       "Claude Code and Codex status in the closed notch",
       "Clipboard history: your last 500 items",
@@ -271,8 +284,8 @@ export const plans: Plan[] = [
     items: [
       "Clipboard history up to 5,000 items",
       "Four widget pages instead of one",
-      "Custom HUD colours and themes",
-      "iCloud sync for your Shelf and clipboard across Macs",
+      "Themes for the whole notch, and custom HUD colours",
+      "iCloud sync across Macs: Shelf notes and links, and copied text, links and colours",
       "App icon packs and a custom Widgets tab icon",
       "Floating shelf: shake a file while dragging to keep it on the Shelf",
       "Shelf tools: compress and combine PDFs, compress videos, make GIFs",
@@ -288,7 +301,7 @@ export const plans: Plan[] = [
 export const faqs = [
   {
     q: "Is Eyebrow really free?",
-    a: "Yes. Every feature on this page not marked Pro ships in the free app, with no trial, no time limit and no ads. Pro is a single one-time purchase that raises three ceilings: clipboard history, widget pages and tabs. It also adds Face Unlock, vertical tabs, live activities, the Live tab with Claude Code sessions, custom HUD colours and themes, iCloud sync, app icon packs with a custom Widgets tab icon, a floating shelf, PDF and video tools for the Shelf, and a meeting reminder that opens the notch when a meeting is about to start. Nothing you get for free is ever moved behind it.",
+    a: "Yes. Every feature on this page not marked Pro ships in the free app, with no trial, no time limit and no ads. Pro is a single one-time purchase that raises three ceilings: clipboard history, widget pages and tabs. It also adds Face Unlock, vertical tabs, live activities, the Live tab with Claude Code sessions, themes for the whole notch, custom HUD colours, iCloud sync, app icon packs with a custom Widgets tab icon, a floating shelf, PDF and video tools for the Shelf, and a meeting reminder that opens the notch when a meeting is about to start. Nothing you get for free is ever moved behind it.",
   },
   {
     q: "Is Pro a subscription?",
@@ -296,11 +309,11 @@ export const faqs = [
   },
   {
     q: "Does my data leave my Mac?",
-    a: "Almost none of it. There is no account, no telemetry and no server of ours to send anything to. Your clipboard, shelf, screenshots, notes and calendar stay local, and transcription runs on Apple's on-device recogniser. A few optional features do reach out, because they can't work otherwise: Weather sends your approximate coordinates to Open-Meteo, Lyrics sends the track title and artist to LRCLIB, sports scores come from ESPN, Builds reads your CI runs from GitHub or GitLab with the token you give it, and Speed Test measures against Cloudflare. With Pro, iCloud sync (off until you turn it on) keeps your Shelf and clipboard in your own private iCloud, which we cannot read. The privacy policy lists every request in full.",
+    a: "Almost none of it. There is no account, no telemetry and no server of ours to send anything to. Your clipboard, shelf, screenshots, notes and calendar stay local, and transcription runs on Apple's on-device recogniser. A few optional features do reach out, because they can't work otherwise: Weather sends your approximate coordinates to Open-Meteo, Lyrics sends the track title and artist to LRCLIB, sports scores come from ESPN, Builds reads your CI runs from GitHub or GitLab with the token you give it, and Speed Test measures against Cloudflare. With Pro, iCloud sync (off until you turn it on) keeps your Shelf notes and links, the text, links and colours you copy, and a few settings in your own iCloud, which we cannot read. Files and images are never synced. The privacy policy lists every request in full.",
   },
   {
     q: "Does Eyebrow work with Siri?",
-    a: `${siriLive ? "Yes." : "It will from version 5.2, which is coming soon."} You can ask Siri to run a timer, keep your Mac awake, add a note, run a speed test, switch speakers, mute your microphone or open a page of the notch. The phrases are in English for now and include the word Eyebrow; Settings › Shortcuts in the app lists some to try. The same actions are in the Shortcuts app and Spotlight. On macOS 27, Eyebrow also gives Siri AI its timer and notes. All of it is free.`,
+    a: `${siriLive ? "Yes." : "Not in the App Store version yet: it arrives in the next update."} ${siriLive ? "You can" : "You will be able to"} ask Siri to run a timer, keep your Mac awake, add a note, run a speed test, switch speakers, mute your microphone or open a page of the notch. The phrases are in English for now and include the word Eyebrow; Settings › Shortcuts in the app lists some to try. The same actions are in the Shortcuts app and Spotlight. On macOS 27, Eyebrow also gives Siri AI its timer and notes. All of it is free.`,
   },
   {
     q: "What can Siri see in Eyebrow?",
@@ -316,7 +329,7 @@ export const faqs = [
   },
   {
     q: "Which permissions does it ask for, and why?",
-    a: "Only for what you turn on. Calendar and Reminders for your day, Microphone and Speech Recognition for transcription, Accessibility for call controls, access to your screenshots folder for screenshot interception, Notifications for timer alerts. Every one is optional and revocable.",
+    a: "Only for what you turn on. Calendar and Reminders for your day, Microphone and Speech Recognition for transcription, Location for weather, Camera for the mirror and Face Unlock, Accessibility for call controls and Face Unlock, Bluetooth for the battery level of your devices, Automation for music controls and browser tabs, your Downloads and screenshots folders for download progress and new screenshots, and Notifications for timer and build alerts. Every one is optional and revocable.",
   },
   {
     q: "Will it get in the way of full-screen video?",
